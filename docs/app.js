@@ -50,6 +50,7 @@ function render() {
     button.disabled = mark !== "." || Boolean(won) || full;
     button.textContent = mark === "." ? "" : mark;
     button.dataset.mark = mark;
+    button.classList.toggle("winning", Boolean(won?.line.includes(cell)));
     button.setAttribute("aria-label", `Square ${cell + 1}, ${mark === "." ? "empty" : mark}`);
   });
   ui.status.textContent = won ? `${won.mark} wins.` : full ? "Draw." : `${turn} to move.`;
