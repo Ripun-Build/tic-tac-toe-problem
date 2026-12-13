@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="solver.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Tic-Tac-Toe</h1>
+    <div class="mode">
+      <label for="mode">Play mode</label>
+      <select id="mode">
+        <option value="analysis">Two players</option>
+        <option value="X">Computer · Play as X</option>
+        <option value="O">Computer · Play as O</option>
+      </select>
+    </div>
+    <p id="status" role="status"></p>
+    <div id="board" class="board" role="group" aria-label="Tic-Tac-Toe board"></div>
+    <div class="controls">
+      <button id="reset" type="button">New game</button>
+      <button id="undo" type="button">Undo</button>
+    </div>
+  </main>
+</body>
+</html>
